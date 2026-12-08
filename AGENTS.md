@@ -1,9 +1,9 @@
 # Katalog — zasady projektu
 
-- Interfejs po polsku, nazwy plików, klas i metod po angielsku.
-- Jeden ekran to jeden plik `.axaml` i jeden plik `.axaml.cs`.
-- Nie używaj bibliotek.
-- Dane wczytujemy wyłącznie z pliku `dane/pozycje.txt`, format `tytuł;rok;ocena`.
-- Wszystkie pliki w UTF-8.
+- Interfejs po polsku, nazwy plików, klas, metod i zmiennych po angielsku.
+- Jeden ekran to jeden plik `.axaml` i jeden plik `.axaml.cs` (bez łączenia ekranów w jednym pliku).
+- Bez dodatkowych bibliotek/pakietów NuGet — tylko to, co daje szablon projektu.
+- Dane wczytujemy i zapisujemy wyłącznie do pliku `dane/pozycje.txt`, format `tytuł;rok;ocena` (UTF-8).
 - Nie zmieniaj plików, o które nie było prośby.
-- Kod ma być porządny.
+- Krótkie metody: jedna metoda robi jedną rzecz.
+- Przełączanie ekranów: jedno okno, podmiana zawartości (`ContentControl`) w kodzie.
